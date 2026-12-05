@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YojanaSahayak AI</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div class="brand">🇮🇳 YojanaSahayak <span>AI</span></div><p>Your assistant for understanding government schemes</p></header>
+<main>
+  <section class="panel">
+    <h2>1. Add official scheme documents</h2>
+    <p class="muted">Upload official PDF guidelines, FAQs or notifications. Scanned PDFs without selectable text are not supported in this starter version.</p>
+    <form id="upload-form"><input id="pdf-file" type="file" accept=".pdf" required><button>Upload and index PDF</button></form>
+    <div id="upload-status" class="status"></div>
+    <h3>Indexed documents</h3><ul id="documents"><li>Loading...</li></ul>
+  </section>
+
+  <section class="panel">
+    <h2>2. Ask about a scheme</h2>
+    <label for="language">Response language</label>
+    <select id="language"><option value="auto">Same as my question</option><option value="en">English</option><option value="hi">Hindi</option><option value="hinglish">Hinglish</option></select>
+    <div id="chat-box" class="chat-box"><div class="bubble assistant">Hello! Upload official scheme PDFs, then ask me questions about their benefits, eligibility conditions or application process.</div></div>
+    <form id="chat-form"><input id="question" placeholder="Example: What documents are mentioned for this scheme?" required><button>Ask</button></form>
+  </section>
+
+  <section class="panel">
+    <h2>3. Basic eligibility screening</h2>
+    <p class="muted">This section only checks rules that have been explicitly verified and configured. Current starter records are intentionally marked for manual verification.</p>
+    <div class="profile-grid">
+      <label>Age<input id="age" type="number" min="0" placeholder="e.g. 35"></label>
+      <label>State<input id="state" placeholder="e.g. Uttar Pradesh"></label>
+      <label>Occupation<input id="occupation" placeholder="e.g. Farmer"></label>
+      <label>Annual family income (₹)<input id="income" type="number" min="0" placeholder="e.g. 180000"></label>
+    </div>
+    <button id="check-eligibility">Check configured criteria</button>
+    <div id="eligibility-results"></div>
+  </section>
+</main>
+<footer>Information assistant only. It does not provide government approval or guarantee eligibility. Always verify details with the official scheme authority.</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body></html>

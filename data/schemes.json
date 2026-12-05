@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PM-KISAN",
+    "state": "Central",
+    "official_url": "https://pmkisan.gov.in/",
+    "verified_rules": []
+  },
+  {
+    "name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+    "state": "Central",
+    "official_url": "https://pmayg.nic.in/",
+    "verified_rules": []
+  },
+  {
+    "name": "Ayushman Bharat - PM-JAY",
+    "state": "Central",
+    "official_url": "https://pmjay.gov.in/",
+    "verified_rules": []
+  },
+  {
+    "name": "Uttar Pradesh state schemes",
+    "state": "Uttar Pradesh",
+    "official_url": "https://up.gov.in/",
+    "verified_rules": []
+  }
+]
